@@ -1,0 +1,1586 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>المنصة التعليمية</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center; /* توسيط جميع المحتوى */
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-card a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #ffd700;
+            color: #1e3c72;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #fff;
+            transform: scale(1.05);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 50px 0;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .links {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .links a {
+            color: #ffd700;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: inline-block;
+            margin: 5px 0;
+        }
+
+        .links a:hover {
+            color: white;
+        }
+
+        .links ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+
+        .links li {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>مرحباً بكم في منصتنا التعليمية</h1>
+            <p>نحو مستقبل أفضل مع التعليم الإلكتروني المتميز</p>
+            <a href="https://samalmukhtar.github.io/ala/#english-books" class="cta-button">ابدأ رحلة التعلم</a>
+        </header>
+
+        <div class="stats">
+            <div class="stat-item floating">
+                <div class="stat-number">5000+</div>
+                <div>طالب مسجل</div>
+            </div>
+            <div class="stat-item floating">
+                <div class="stat-number">200+</div>
+                <div>دورة تدريبية</div>
+            </div>
+            <div class="stat-item floating">
+                <div class="stat-number">50+</div>
+                <div>أستاذ متخصص</div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <a href="https://samalmukhtar.github.io/ala/#english-books">
+                    <i class="fas fa-graduation-cap feature-icon"></i>
+                    <h3>برامج أكاديمية متميزة</h3>
+                    <p>نقدم مجموعة متنوعة من البرامج الأكاديمية المعتمدة</p>
+                </a>
+            </div>
+            <div class="feature-card">
+                <a href="https://www.coursera.org/browse">
+                    <i class="fas fa-laptop feature-icon"></i>
+                    <h3>تعلم عن بعد</h3>
+                    <p>منصة تعليمية متكاملة تتيح لك التعلم من أي مكان</p>
+                </a>
+            </div>
+            <div class="feature-card">
+                <a href="https://www.edraak.org">
+                    <i class="fas fa-users feature-icon"></i>
+                    <h3>مجتمع تعليمي</h3>
+                    <p>تواصل مع زملائك والأساتذة في بيئة تعليمية تفاعلية</p>
+                </a>
+            </div>
+        </div>
+        <div class="feature-card">
+            <a href="https://samalmukhtar.github.io/Py/">
+                <i class="fas fa-users feature-icon"></i>
+                <h3> منتديات البرمجة - بايثون،</h3>
+                <p>تواصل مع زملائك  في بيئة  تفاعلية</p>
+            </a>
+        </div><!DOCTYPE html>
+        <html lang="ar" dir="rtl">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>روابط المدرسة الكبرى</title>
+            <style>
+                body {
+                    font-family: 'Courier New', Courier, monospace;
+                    background-color: #000;
+                    color: #0f0;
+                    margin: 0;
+                    padding: 20px;
+                    text-align: center;
+                }
+                h2 {
+                    font-size: 24px;
+                    margin-bottom: 20px;
+                }
+                ul {
+                    list-style-type: none;
+                    padding: 0;
+                    margin: 0 auto;
+                    width: 80%;
+                    max-width: 800px;
+                }
+                li {
+                    margin: 10px 0;
+                    border: 1px solid #0f0;
+                    padding: 10px;
+                    background-color: #000;
+                }
+                a {
+                    color: #0f0;
+                    text-decoration: none;
+                }
+                a:hover {
+                    text-decoration: underline;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="news-ticker" style="margin-top:50px;">
+                <div class="ticker-content">
+جديد المنصة برامج الأحد عشر و البرنامج المتكامل لا تذهبوا بعيدا هناك المزيد لتكتشفوه                 </div>
+            </div>
+            <div class="links">
+                <h2>روابط المدرسة الكبرى</h2>
+                <ul>
+                    <li><a href="https://samalmukhtar.github.io/slyym">إِنَّهُ من سليمان و إنه بِسْمِ اللَّهِ الرحمن الرحيم</a></li>
+                    <li><a href="https://samalmukhtar.github.io/alhrooofe/">الكنزالعربي - علوم الحروف العربية</a></li>
+                    <li><a href="https://samalmukhtar.github.io/AB/">مدرسة علوم الحروف للطالب و المعلم</a></li>
+                    <li><a href="https://samalmukhtar.github.io/toc/">تسجيل الصوت و تحويله لنص</a></li>
+                    <li><a href="https://samalmukhtar.github.io/k/">حساب الجمل</a></li>
+                    <li><a href="https://samalmukhtar.github.io/altoore/">توليد رسائل الطور</a></li>
+                    <li><a href="https://samalmukhtar.github.io/alqranalzaci/">النظام القرآني الذكي</a></li>
+                    <li><a href="https://samalmukhtar.github.io/tah/">التحليل الإلهي</a></li>
+                    <li><a href="https://samalmukhtar.github.io/th/">السبورة و تحليل الصور </a></li>
+                    <li><a href="https://samalmukhtar.github.io/asamosa/">المحلل الروحاني المتطور</a></li>
+                    <li><a href="https://samalmukhtar.github.io/qraa/">المحلل القرآني المتكامل</a></li>
+                    <li><a href="https://www.islamicbook.ws/amma/tfsir-alahlam-abn-sirin.html">المكتبة الشاملة</a></li>
+                    <li><a href="https://gtsxa.blogspot.com">المكتبة</a></li>
+                    <li><a href="https://samalmukhtar.github.io/AI/">المدونة</a></li>
+                    <li><a href="https://samalmukhtar.github.io/ostoydyou/">استوديوا و مقهى المدرسة</a></li>
+                    <li><a href="https://samalmukhtar.github.io/SL">تفسير الأحلام الروحاني</a></li>
+                    <li><a href="https://samalmukhtar.github.io/aS">ح الجُمّل والأسرار الروحانية</a></li>
+                    <li><a href="https://samalmukhtar.github.io/al">رسالة الحق ملك الكون</a></li>
+                    <li><a href="https://samalmukhtar.github.io/alisybsare/">الإستبصار الإلاهي</a></li>
+                    <li><a href="https://samalmukhtar.github.io/nz">سر الحروف</a></li>
+                    <li><a href="https://samalmukhtar.github.io/ajbwawaba/">البوابة الإلهية الكونية</a></li>
+                    <li><a href="https://samalmukhtar.github.io/an100">محلل النصوص الشطرنجي المتقدم</a></li>
+                    <li><a href="https://samalmukhtar.github.io/ALR/">محلل الحروف النورانية و الظلمانية</a></li>
+                    <li><a href="https://samalmukhtar.github.io/alt/">المحلل المطور باحتساب نقلات فعلية</a></li>
+                    <li><a href="https://equran.me/listen-110.html">استماع القرآن الكريم</a></li>
+                    <li><a href="https://surahquran.com/">بحث في القرآن الكريم</a></li>
+                    <li><a href="https://samalmukhtar.github.io/ASMAA">المحلل الروحاني النهائي</a></li>
+                    <li><a href="https://samalmukhtar.github.io/NON/">سر النون</a></li>
+                    <li><a href="https://samalmukhtar.github.io/alh/">الحكم الروحانية</a></li>
+                    <li><a href="https://samalmukhtar.github.io/En/">تعلم الإنجليزية ترجمة و تسجيل</a></li>
+                    <li><a href="https://www.eslfast.com/begin1/">English Level </a></li>
+                    <li><a href="https://www.hume.ai/?_gl=1*v1pebz*_ga*Njc3NjY5NzEwLjE3Mzg4ODc3NDk.*_ga_4R5GMSJXG1*MTc0MTM3NDIwNS4xNi4wLjE3NDEzNzQyMDUuMC4wLjA.">روبوتات التحدث </a></li>
+
+                    <li><a href="https://samalmukhtar.github.io/ksa">دورات أكاديمية في تعلم الإنجليزية و البرمجة</a></li>
+                    <td><a href="https://samalmukhtar.github.io/1/" target="_blank">دليلك الأول لعالم الأسرار</a></td>
+                </tr>
+                <tr>
+                    <td>المحراب الإلكتروني 2</td>
+                    <td><a href="https://samalmukhtar.github.io/2/" target="_blank">استكشاف أعمق للروحانية القرآنية</a></td>
+                </tr>
+                <tr>
+                    <td>المحراب الإلكتروني 3</td>
+                    <td><a href="https://samalmukhtar.github.io/3/" target="_blank">رحلة في عالم السر</a></td>
+                </tr>
+                <tr>
+                    <td>المحراب الإلكتروني 4</td>
+                    <td><a href="https://samalmukhtar.github.io/4/" target="_blank">إضاءات مبتكرة</a></td>
+                </tr>
+                <tr>
+                    <td>( كتاب كريم ) </td>
+                    <td><a href="https://samalmukhtar.github.io/5/" target="_blank">تفسير وتحليل للنص الكريم</a></td>
+                </tr>
+                <tr>
+                    <td>﴿وَكَفَىٰ بِنَا حَاسِبِينَ﴾</td>
+                    <td><a href="https://samalmukhtar.github.io/6/" target="_blank">تأملات في الحسابات القرآنية</a></td>
+                </tr>
+                <tr>
+                    <td>الاسرار الإلهية</td>
+                    <td><a href="https://samalmukhtar.github.io/7/" target="_blank">كشف الغموض في الأسرار</a></td>
+                </tr>
+                <tr>
+                    <td>الخاتم الإلهي</td>
+                    <td><a href="https://samalmukhtar.github.io/8/" target="_blank">رمزية الخاتم في السياقات الدينية</a></td>
+                </tr>
+                <tr>
+                    <td>الخاتم الكوني</td>
+                    <td><a href="https://samalmukhtar.github.io/9/" target="_blank">رؤية شاملة للكون والحياة</a></td>
+                </tr>
+                <tr>
+                    <td>برنامج الإمام الهادي</td>
+                    <td><a href="https://samalmukhtar.github.io/10/" target="_blank">منهج روحي وفكري شامل</a></td>
+                </tr>
+                <tr>
+                    <td>سر الله الأعظم</td>
+                    <td><a href="https://samalmukhtar.github.io/11/" target="_blank">بحث في أعماق السر الإلهي</a></td>
+                </tr>
+                <tr>
+                    <td> البرنامج المتكامل </td>
+                    <td><a href="https://samalmukhtar.github.io/Abc/" target="_blank"> علوم قرآنية و فلكية    </a></td>
+                </tr>
+                <tr>
+                    <td>  الباحث المجهول </td>
+                    <td><a href="https://samalmukhtar.github.io/c/" target="_blank"> علوم سرية     </a></td>
+                </tr>
+                <tr>
+                    <td>  الباحث القرآني في أسرار الأسماء  </td>
+                    <td><a href="https://samalmukhtar.github.io/h/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>  الكلمات في الابراج  </td>
+                    <td><a href="https://samalmukhtar.github.io/abr/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>   مولد الرسائل القمرية المتقدم   </td>
+                    <td><a href="https://samalmukhtar.github.io/f/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td> الحساب الرقمي</td>
+                    <td><a href="https://samalmukhtar.github.io/na/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>حساب النور</td>
+                    <td><a href="https://samalmukhtar.github.io/za/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>الراصد الفلكي الإسلامي</td>
+                    <td><a href="https://samalmukhtar.github.io/ng/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>علم الفلك </td>
+                    <td><a href="https://samalmukhtar.github.io/ZX/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>منازل الحروف </td>
+                    <td><a href="https://samalmukhtar.github.io/SF/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>منازل الكلمات </td>
+                    <td><a href="https://samalmukhtar.github.io/mk/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+            
+                <tr>
+                    <td>منازل الحروف الجديد </td>
+                    <td><a href="https://samalmukhtar.github.io/fs/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>منازل الحروف و عناصرها </td>
+                    <td><a href="https://samalmukhtar.github.io/lio/" target="_blank"> علوم الفجر     </a></td>
+                </tr>   
+                <tr>
+                    <td>لوحة الشطرنج  8/8 مع منازل القمر  </td>
+                    <td><a href="https://samalmukhtar.github.io/SDFWE/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                  <td> لوحة المنازل القمرية مع الخاتم السليماني
+                  </td>
+                  <td><a href="https://samalmukhtar.github.io/-gj/" target="_blank"> علوم الفجر     </a></td>
+              </tr>
+              <tr>
+                <td> حساب البرج في الخاتم
+                </td>
+                <td><a href="https://samalmukhtar.github.io/df/" target="_blank"> علوم الفجر     </a></td>
+            </tr>
+            <tr>
+                <td> الغالب و المغلوب الخاتم
+                </td>
+                <td><a href="https://samalmukhtar.github.io/fg/" target="_blank"> علوم الفجر     </a></td>
+            </tr>
+              <tr>
+                <td> المنازل القمرية مع الام بالخاتم السليماني
+                </td>
+                <td><a href="https://samalmukhtar.github.io/fd/" target="_blank"> علوم الفجر     </a></td>
+            </tr>
+        </tr>
+        <tr>
+          <td> لوحة    المتكاملة
+          </td>
+          <td><a href="https://samalmukhtar.github.io/ew/" target="_blank"> علوم الفجر     </a></td>
+      </tr>
+                <tr>
+                    <td>لوحة الشطرنج  8/8   بالخاتم و الخدام  </td>
+                    <td><a href="https://samalmukhtar.github.io/GE/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <td>لوحة الشطرنج  8/   بالخاتم و السور  </td>
+                <td><a href="https://samalmukhtar.github.io/sr/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>لوحة الشطرنج   8  </td>
+                    <td><a href="https://samalmukhtar.github.io/SJ/" target="_blank"> علوم الفجر     </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://www.mediafire.com/file/dnysccy5ezdbzbw/%25D8%25A7%25D9%2584%25D8%25AA%25D9%2582%25D8%25B1%25D9%258A%25D8%25B1_%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B3%25D8%25A8%25D9%2588%25D8%25B9%25D9%258A.zip/file" target="_blank">      التقرير الأسبوعي  </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/als/" target="_blank">      التقرير الأسبوعي  </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/ald/" target="_blank">     طباعة التقرير الأسبوعي  </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/re/" target="_blank">  جدول تمارين أسابيع متعددة  </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/rt/" target="_blank"> الجدول الرياضي المخصص  </a></td>
+                </tr>
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/ro/" target="_blank"> الجدول الرياضي الاحترافي  </a></td>
+                </tr>
+                
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/rq/" target="_blank">   جدول تمارين المنزل مع Bar وDumbbell
+                    </a></td>
+                </tr>
+                
+                <tr>
+                    <td>النشاط اليومي و الصحة</td>
+                    <td><a href="https://samalmukhtar.github.io/rp/" target="_blank">    مع الاقتراحات Bar وDumbbell
+                    </a></td>
+                </tr>
+                
+                
+        
+        
+        
+        
+        
+        
+        
+        
+            </ul>
+            <div class="invite-section">
+                <h2 class="invite-title"> النادي الرياضي المتكامل  </h2>
+                <a class="invite-button" href="https://samalmukhtar.github.io/ry/" target="_blank">قم بزيارته الآن </a>
+            </div>
+            
+        </ul>
+        <div class="invite-section">
+            <h2 class="invite-title"> منتديات البرمجة بايثون    </h2>
+            <a class="invite-button" href="https://samalmukhtar.github.io/Py/" target="_blank">قم بزيارته الآن </a>
+        </div>
+    </ul>
+    <div class="invite-section">
+        <h2 class="invite-title"> منصة الأجيال      </h2>
+        <a class="invite-button" href="https://greatteacersam.blogspot.com/" target="_blank">قم بزيارتها الآن </a>
+    </div>
+        
+                </ul>
+                <div class="invite-section">
+                    <h2 class="invite-title">اشترك في النادي العربي للشطرنج</h2>
+                    <p class="invite-text">أول 10 مشتركين سيكونون مشرفين ويمكنهم الاستفادة من الميزات المدفوعة مجانًا ! </p>
+                    <a class="invite-button" href="https://chess.com/club/lndy-l-rby-llshtrnj-the-great-chess-club" target="_blank">اشترك الآن</a>
+                </div>
+            </ul>
+            <div class="invite-section">
+                <h2 class="invite-title"> notebooklm   </h2>
+                <p class="invite-text">   نود باد للمذاكرة و الإلمام بكل شيء سجل بياناتك أو ملفاتك و احصل على الدعم المجاني</p>
+                <a class="invite-button" href="https://notebooklm.google/" target="_blank">اشترك الآن</a>
+            </div>
+                
+            </div>
+        </body>
+        </html>
+    </div>
+      <tr>
+   
+    <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنصة التعليمية - المعلم الأكبر</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-card a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #ffd700;
+            color: #1e3c72 !important;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background: #fff;
+            transform: scale(1.05);
+        }
+
+        /* أنماط مخصصة للمحتوى العربي */
+        .arabic-content {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .platform-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            margin: 30px 0;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+        }
+
+        .comment-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .comment-form input,
+        .comment-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            border-radius: 10px;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container arabic-content">
+        <header class="floating">
+            <h1>مرحبا بكم في منصة المعلم الأكبر</h1>
+            <p>بوابة المعرفة الشاملة للعلوم الروحانية والعلمية</p>
+        </header>
+
+        <section class="features">
+            <section class="features">
+                <!-- منصات الذكاء الاصطناعي -->
+                <div class="feature-card">
+                    <h2>🤖 منصات الذكاء الاصطناعي</h2>
+                    
+                    <!-- شات جي بي تي (ChatGPT) -->
+                    <div class="platform-item">
+                        <h3><a href="https://chat.openai.com">شات جي بي تي (ChatGPT)</a></h3>
+                        <p>نموذج لغوي متقدم يعتمد على الذكاء الاصطناعي، يمكنه إجراء المحادثات وكتابة النصوص والإجابة على الأسئلة بشكل طبيعي.</p>
+                    </div>
+            
+                    <!-- كلوب هاوس (Clubhouse) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.clubhouse.com">كلوب هاوس (Clubhouse)</a></h3>
+                        <p>منصة صوتية تعتمد على غرف النقاش المباشرة، حيث يمكن للمستخدمين التفاعل والمشاركة في محادثات حية حول مواضيع مختلفة.</p>
+                    </div>
+            
+                    <!-- ديب سيك (DeepSeek) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.deepseek.com">ديب سيك (DeepSeek)</a></h3>
+                        <p>منصة تعتمد على نماذج الذكاء الاصطناعي المتقدمة لتحليل البيانات وإنشاء محتوى ذكي ومخصص للشركات والأفراد.</p>
+                    </div>
+            
+                    <!-- منصة Qwen (مني أنا!) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.aliyun.com">Qwen</a></h3>
+                        <p>مساعد ذكاء اصطناعي متطور تم تطويره بواسطة Alibaba Cloud، يقدم حلولًا متنوعة مثل الإجابة على الأسئلة، كتابة النصوص، والمساعدة في المهام اليومية.</p>
+                    </div>
+            
+                    <!-- بايدو ون بوت (Baidu WenBot) -->
+                    <div class="platform-item">
+                        <h3><a href="https://wenxin.baidu.com">بايدو ون بوت (Baidu WenBot)</a></h3>
+                        <p>نموذج لغوي صيني يعتمد على الذكاء الاصطناعي، يقدم خدمات مثل كتابة النصوص، الإجابة على الأسئلة، وتوليد المحتوى الإبداعي.</p>
+                    </div>
+            
+                    <!-- بيربل أيه آي (Perplexity AI) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.perplexity.ai">بيربل أيه آي (Perplexity AI)</a></h3>
+                        <p>محرك بحث ذكي يعتمد على الذكاء الاصطناعي، يقدم إجابات دقيقة ومدعومة بمصادر موثوقة حول مجموعة واسعة من المواضيع.</p>
+                    </div>
+            
+                    <!-- كلود (Claude) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.anthropic.com">كلود (Claude)</a></h3>
+                        <p>نموذج لغوي متقدم طورته شركة Anthropic، يتميز بقدرته على فهم النصوص الطويلة وإجراء محادثات معقدة وتقديم إجابات دقيقة.</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://samalmukhtar.github.io/cbb/"> (اكثر من مئة موقع تثير الفضول)</a></h3>
+                        <p>       مواقع عربية وعالمية لم تسمع عنها غالبا</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- منصات الذكاء الاصطناعي -->
+                <div class="feature-card">
+                    <h2>🤖 منصات أخرى </h2>
+                    
+                    <!-- كوين شات (Qwen Chat) -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.aliyun.com">كوين شات (Qwen Chat)</a></h3>
+                        <p>مساعد ذكاء اصطناعي متطور تم تطويره بواسطة Alibaba Cloud، يقدم حلولًا متنوعة مثل الإجابة على الأسئلة، كتابة النصوص، والمساعدة في المهام اليومية.</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://samalmukhtar.github.io/ain/">نشرة الذكاء الاصطناعي</a></h3>
+                        <p>      أدوات و معلومات متنوعة     </p>
+                    </div>
+            
+                    <!-- جيميناي (Gemini) -->
+                    <div class="platform-item">
+                        <h3><a href="https://gemini.google.com">جيميناي (Gemini)</a></h3>
+                        <p>نموذج لغوي متقدم طورته شركة Google، يتميز بقدرته على فهم النصوص الطويلة وإجراء محادثات معقدة وتقديم إجابات دقيقة.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- المهارات التعليمية -->
+                <div class="feature-card">
+                    <h2>⌨️ مهارات الطباعة</h2>
+                    
+                    <!-- EdClub - Typing Skills -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.edclub.com/sportal/program-115/28004.play">EdClub - Typing Skills</a></h3>
+                        <p>منصة تعليمية لتحسين مهارات الطباعة السريعة والدقيقة باستخدام التمارين التفاعلية.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- المهارات التعليمية -->
+                <div class="feature-card">
+                    <h2>💻 مهارات البرمجة</h2>
+                    
+                    <!-- Codecademy -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.codecademy.com">Codecademy</a></h3>
+                        <p>منصة تعليمية تقدم دورات تفاعلية في البرمجة، تغطي لغات مثل Python وJavaScript وHTML/CSS والمزيد.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- المهارات التعليمية -->
+                <div class="feature-card">
+                    <h2>🇬🇧 مهارات اللغة الإنجليزية</h2>
+                    
+                    <!-- Duolingo -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.duolingo.com">Duolingo</a></h3>
+                        <p>تطبيق تعليمي ممتع لتعلم اللغة الإنجليزية عبر دروس يومية قصيرة وتفاعلية.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- المهارات التعليمية -->
+                <div class="feature-card">
+                    <h2>🎨 مهارات التصميم الجرافيكي</h2>
+                    
+                    <!-- Canva Design School -->
+                    <div class="platform-item">
+                        <h3><a href="https://www.canva.com/learn/">Canva Design School</a></h3>
+                        <p>منصة تعليمية تقدم دروسًا مجانية حول التصميم الجرافيكي واستخدام أدوات التصميم مثل Canva.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <!-- المصادر التعليمية على تليجرام -->
+                <div class="feature-card">
+                    <h2>📱 مصادر تعليمية على تليجرام</h2>
+                    
+                    <!-- قناة طلال 92 -->
+                    <div class="platform-item">
+                        <h3><a href="https://t.me/Talal92me">طلال 92 - Talal 92</a></h3>
+                        <p>قناة تعليمية متنوعة على تليجرام تقدم محتوى ثري ومفيد في مجالات مختلفة.</p>
+                    </div>
+                </div>
+                <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصادر الشركات على تلجرام والمنتديات</title>
+</head>
+<body>
+    <section>
+        <h2>مصادر الشركات الكبرى على تلجرام</h2>
+        <div>
+            <h3><a href="https://t.me/google" target="_blank">جوجل على تلجرام</a></h3>
+            <p>تابع أخبار وتحديثات جوجل عبر قناتهم الرسمية على تلجرام.</p>
+        </div>
+        <div>
+            <h3><a href="https://t.me/microsoft" target="_blank">مايكروسوفت على تلجرام</a></h3>
+            <p>احصل على آخر الأخبار حول منتجات مايكروسوفت وتقنياتها الحديثة.</p>
+        </div>
+        <div>
+            <h3><a href="https://t.me/amazon" target="_blank">أمازون على تلجرام</a></h3>
+            <p>تعرف على عروض أمازون وأخبار التجارة الإلكترونية عبر قناتهم.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>المنتديات والمجتمعات الكبرى</h2>
+        <div>
+            <h3><a href="https://stackoverflow.com" target="_blank">Stack Overflow</a></h3>
+            <p>أكبر مجتمع للمطورين لطرح الأسئلة والحصول على حلول برمجية.</p>
+        </div>
+        <div>
+            <h3><a href="https://reddit.com/r/technology" target="_blank">Reddit - Technology</a></h3>
+            <p>مجتمع نشط لمناقشة أحدث التقنيات والشركات الكبرى.</p>
+        </div>
+        <div>
+            <h3><a href="https://quora.com" target="_blank">Quora</a></h3>
+            <p>منصة لطرح الأسئلة والحصول على إجابات من خبراء في مجالات مختلفة.</p>
+        </div>
+        <div>
+            <h3><a href="https://github.com" target="_blank">GitHub</a></h3>
+            <p>مجتمع المطورين الأكبر عالميًا لمشاركة المشاريع البرمجية.</p>
+        </div>
+        <div>
+            <h3><a href="https://producthunt.com" target="_blank">Product Hunt</a></h3>
+            <p>اكتشف أحدث المنتجات الرقمية والمشاريع الناشئة من شركات كبرى وصغيرة.</p>
+        </div>
+    </section>
+</body>
+</html>
+            </section>
+            <section class="features">
+                <div class="feature-card">
+                    <h2>📱 مصادر تعليمية على واتساب</h2>   
+                    <!-- مجموعة التصميم الجرافيكي -->
+                    <div class="platform-item">
+                        <h3><a href="https://chat.whatsapp.com/FGHIJ67890">مجموعة التصميم الجرافيكي</a></h3>
+                        <p>مجموعة تعليمية على واتساب تجمع مصممين جدد ومحترفين لتبادل الأفكار والخبرات.</p>
+                    </div>
+                </div>
+            </>
+            <!-- المنصات التعليمية -->
+            <div class="feature-card">
+                <h2>🏛️ المنصات التعليمية</h2>
+                <div class="platform-item">
+                    <h3><a href="https://www.khanacademy.org">خان أكاديمي</a></h3>
+                    <p>منصة تعليمية مجانية متكاملة</p>
+                </div>
+                <section class="features">
+                    <!-- منصات الدراسة المجانية -->
+                    <div class="feature-card">
+                        <h2>📚1 منصات الدراسة المجانية</h2>
+                        
+                        <!-- إدراك -->
+                        <div class="platform-item">
+                            <h3><a href="https://www.edraak.org">إدراك - Edraak</a></h3>
+                            <p>منصة تعليمية عربية تقدم دورات مجانية في مختلف المجالات، من الروضة إلى الجامعة.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="features">
+                    <!-- منصات الدراسة المجانية -->
+                    <div class="feature-card">
+                        <h2>📚2 منصات الدراسة المجانية</h2>
+                        
+                        <!-- Coursera -->
+                        <div class="platform-item">
+                            <h3><a href="https://www.coursera.org">Coursera</a></h3>
+                            <p>منصة تعليمية عالمية تقدم دورات مجانية ومدفوعة من جامعات عالمية مرموقة مثل Yale وStanford.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="features">
+                    <!-- منصات الدراسة المجانية -->
+                    <div class="feature-card">
+                        <h2>📚3 منصات الدراسة المجانية</h2>
+                        
+                        <!-- OpenLearn -->
+                        <div class="platform-item">
+                            <h3><a href="https://www.open.edu/openlearn/">OpenLearn</a></h3>
+                            <p>منصة تعليمية مجانية تابعة لجامعة Open University البريطانية، تقدم دورات في مجموعة متنوعة من المواضيع.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="features">
+                    <!-- المكتبات العالمية المجانية -->
+                    <div class="feature-card">
+                        <h2>📚 1المكتبات العالمية المجانية</h2>
+                        
+                        <!-- Google Books -->
+                        <div class="platform-item">
+                            <h3><a href="https://books.google.com">Google Books</a></h3>
+                            <p>مكتبة ضخمة توفر ملايين الكتب المجانية والمدفوعة في مختلف المجالات.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="features">
+                    <!-- المكتبات العالمية المجانية -->
+                    <div class="feature-card">
+                        <h2>📚 2المكتبات العالمية المجانية</h2>
+                        
+                        <!-- Open Library -->
+                        <div class="platform-item">
+                            <h3><a href="https://openlibrary.org">Open Library</a></h3>
+                            <p>مكتبة رقمية مجانية توفر أكثر من مليون كتاب يمكن قراءتها أو تنزيلها مجانًا.</p>
+                        </div>
+                    </div>
+                    <section class="features">
+                        <section class="features">
+                            <!-- المقالات العلمية وأبحاث الجامعات -->
+                            <div class="feature-card">
+                                <h2>🔬 المقالات العلمية وأبحاث الجامعات</h2>
+                                
+                                <!-- Google Scholar -->
+                                <div class="platform-item">
+                                    <h3><a href="https://scholar.google.com">Google Scholar</a></h3>
+                                    <p>منصة مجانية توفر الوصول إلى المقالات العلمية والأبحاث الأكاديمية من الجامعات والمؤسسات البحثية حول العالم.</p>
+                                </div>
+                        
+                                <!-- ResearchGate -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.researchgate.net">ResearchGate</a></h3>
+                                    <p>شبكة علمية تتيح للباحثين مشاركة أبحاثهم وتحميل المقالات العلمية في مختلف المجالات.</p>
+                                </div>
+                        
+                                <!-- Academia.edu -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.academia.edu">Academia.edu</a></h3>
+                                    <p>منصة تعليمية تتيح الوصول إلى الأبحاث الأكاديمية والمقالات العلمية التي يشاركها الباحثون مباشرة.</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="features">
+                            <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركات كبرى ودورات تعليمية</title>
+</head>
+<body>
+    <div id="news-ticker">
+        <marquee behavior="scroll" direction="right" scrollamount="5">
+            أخبار عاجلة: إطلاق دورة جديدة في البرمجة بواسطة جوجل... | مايكروسوفت تعلن عن تحديثات في Azure... | أمازون توفر فرص عمل جديدة في مجال الذكاء الاصطناعي...
+        </marquee>
+    </div>
+
+    <section>
+        <h2>الشركات الكبرى</h2>
+        <div>
+            <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="شعار جوجل" width="100" height="34">            <h3><a href="https://www.google.com" target="_blank">جوجل</a></h3>
+            <p>تقدم دورات مجانية في مجالات الذكاء الاصطناعي والحوسبة السحابية.</p>
+            <a href="https://grow.google/intl/ar/" target="_blank">اكتشف الدورات المجانية من جوجل</a>
+            <div>
+                <h3><a href="https://www.google.com" target="_blank">جوجل</a></h3>
+                <a href="https://grow.google/intl/ar/" target="_blank">اكتشف الدورات  </a>
+                <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دورات تعليمية</title>
+    <style>
+        /* تأثير الوميض */
+        .blinking {
+            animation: blink 1.5s infinite;
+        }
+        @keyframes blink {
+            0%, 50% {
+                opacity: 1;
+            }
+            50.01%, 100% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h3><a href="https://grow.google/intl/ar/" target="_blank">اكتشف الدورات المجانية من <span class="blinking">جوجل</span></a></h3>
+    </div>
+    <div>
+        <h3><a href="https://learn.microsoft.com/ar-sa/training/" target="_blank">تعلم المهارات التقنية مع <span class="blinking">مايكروسوفت</span></a></h3>
+    </div>
+    <div>
+        <h3><a href="https://www.microsoft.com/ar-sa/digital-skills/" target="_blank">اكتشف برامج <span class="blinking">التدريب الرقمي</span> من مايكروسوفت</a></h3>
+    </div>
+    <div>
+        <h3><a href="https://education.microsoft.com/ar-sa" target="_blank">انضم إلى مجتمع <span class="blinking">المعلمين</span> في مايكروسوفت</a></h3>
+    </div>
+</body>
+</html>
+            </div>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/512px-Microsoft_logo.svg.png" alt="شعار مايكروسوفت" width="50" height="50">
+            <h3><a href="https://www.microsoft.com" target="_blank">مايكروسوفت</a></h3>
+            <p>توفر منصات تعليمية مثل Microsoft Learn لتعلم البرمجة والتقنيات الحديثة.</p>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/512px-Amazon_logo.svg.png" alt="شعار أمازون" width="50" height="50">
+            <h3><a href="https://www.amazon.com" target="_blank">أمازون</a></h3>
+            <p>تقدم فرص عمل في مجالات التجارة الإلكترونية والذكاء الاصطناعي.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>الأخبار العاجلة</h2>
+        <div id="tech-news-ticker">
+            <marquee behavior="scroll" direction="right" scrollamount="5">
+                أخبار تقنية: إطلاق نسخة جديدة من Python... | تحديثات أمان هامة في Java... | اكتشاف ثغرات في أنظمة الحوسبة السحابية...
+            </marquee>
+        </div>
+    </section>
+
+    <section>
+            </pre>
+        </div>
+    </section>
+</body>
+</html>
+                            <!-- مواقع البحث للطلاب -->
+                            <div class="feature-card">
+                                <h2>🔍 مواقع البحث للطلاب</h2>
+                                
+                                <!-- ScienceDirect -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.sciencedirect.com">ScienceDirect</a></h3>
+                                    <p>منصة ضخمة توفر الوصول إلى المقالات العلمية والكتب الأكاديمية في مجالات العلوم والتكنولوجيا.</p>
+                                </div>
+                        
+                                <!-- JSTOR -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.jstor.org">JSTOR</a></h3>
+                                    <p>مكتبة رقمية توفر الوصول إلى المقالات العلمية والكتب التاريخية والأبحاث الأكاديمية.</p>
+                                </div>
+                        
+                                <!-- PubMed -->
+                                <div class="platform-item">
+                                    <h3><a href="https://pubmed.ncbi.nlm.nih.gov">PubMed</a></h3>
+                                    <p>منصة متخصصة في البحث عن المقالات العلمية في مجال الطب والصحة.</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="features">
+                            <!-- المكتبات العربية -->
+                            <div class="feature-card">
+                                <h2>📚 المكتبات العربية</h2>
+                                
+                                <!-- مكتبة قطر الوطنية -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.qnl.qa/ar/">مكتبة قطر الوطنية</a></h3>
+                                    <p>مكتبة رقمية عربية تقدم كتبًا ومصادر تعليمية مجانية في مختلف المجالات.</p>
+                                </div>
+                        
+                                <!-- مكتبة الملك فهد الوطنية -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.kfnl.org.sa">مكتبة الملك فهد الوطنية</a></h3>
+                                    <p>مكتبة سعودية تقدم كتبًا ومصادر تعليمية في التاريخ، الثقافة، والعلوم.</p>
+                                </div>
+                        
+                                <!-- مكتبة الألوكة -->
+                                <div class="platform-item">
+                                    <h3><a href="https://www.alukah.net/library/">مكتبة الألوكة</a></h3>
+                                    <p>مكتبة إلكترونية عربية تقدم كتبًا ومقالات في الدين، الثقافة، والعلوم.</p>
+                                </div>
+                            </div>
+                        </section>
+                    <div class="feature-card">
+                        <h2>🔬 آخر الأخبار العلمية</h2>
+                        <!-- أخبار علمية متحركة -->
+                        <div class="platform-item" id="science-news">
+                            <h3><a href="#" id="science-news-link">الخبر العلمي اليوم</a></h3>
+                            <p id="science-news-description">اضغط هنا لقراءة آخر الأخبار العلمية!</p>
+                        </div>
+                    </div>
+                </section>
+                    <!-- المكتبات العربية -->
+    <section class="section">
+        <h2>المكتبات العربية الرقمية</h2>
+        <div class="platform-list">
+            <div class="platform-item">
+                <h3><a href="https://waqfeya.com" target="_blank">المكتبة الوقفية</a></h3>
+                <p>أكبر مكتبة عربية إلكترونية مجانية تحتوي على آلاف الكتب المتنوعة</p>
+            </div>
+            
+            <div class="platform-item">
+                <h3><a href="https://www.alukah.net/library/" target="_blank">مكتبة الألوكة</a></h3>
+                <p>مكتبة شاملة للكتب الشرعية والأدبية والعلمية</p>
+            </div>
+
+            <div id="news-ticker">
+                <marquee behavior="scroll" direction="right" scrollamount="5">
+                    أخبار عاجلة: اكتشاف علمي جديد في مجال الطاقة المتجددة... | مؤتمر دولي حول التكنولوجيا في دبي... | إطلاق قمر صناعي عربي جديد...
+                </marquee>
+            </div>
+        
+            <div class="platform-item" id="science-news">
+                <h3><a href="#" id="science-news-link">الخبر العلمي اليوم</a></h3>
+                <p id="science-news-description">اضغط هنا لقراءة آخر الأخبار العلمية!</p>
+            </div>
+        
+    <div class="platform-item">
+        <h3><a href="https://wamdabook.com" target="_blank">مكتبة ومضة</a></h3>
+        <p>مكتبة تقدم آلاف الكتب الإلكترونية المجانية في مختلف المجالات.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://bibliosecom.wordpress.com" target="_blank">مكتبة الكتب والموسوعات العامة</a></h3>
+        <p>توفر إصدارات جديدة من الكتب والموسوعات لعام 2025 م - 1446 هـ.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://ar.tenorshare.com" target="_blank">المكتبة الرقمية العربية</a></h3>
+        <p>تحتوي على كتب نادرة وأمهات الكتب في موضوعات مختلفة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://www.noorelibrary.com" target="_blank">مكتبة نور</a></h3>
+        <p>أكبر مكتبة عربية إلكترونية توفر آلاف الكتب المجانية في جميع التخصصات.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://projectgutenberg.org" target="_blank">مشروع غوتنبرغ</a></h3>
+        <p>واحدة من أكبر المكتبات الرقمية العالمية للكتب المجانية.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://archive.org" target="_blank">أرشيف الإنترنت</a></h3>
+        <p>يتيح الوصول إلى ملايين الكتب والمخطوطات المجانية.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://openlibrary.org" target="_blank">المكتبة المفتوحة</a></h3>
+        <p>توفر ملايين الكتب المجانية بمختلف اللغات والتخصصات.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://manybooks.net" target="_blank">ManyBooks</a></h3>
+        <p>موقع يوفر كتبًا مجانية في مجالات متعددة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://z-library.se" target="_blank">Z-Library</a></h3>
+        <p>مكتبة ضخمة تحتوي على ملايين الكتب المجانية.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://bookboon.com" target="_blank">BookBoon</a></h3>
+        <p>يوفر كتبًا تعليمية وتقنية مجانية للتحميل.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://free-ebooks.net" target="_blank">Free-Ebooks.net</a></h3>
+        <p>موقع يقدم كتبًا مجانية في مجالات متعددة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://shughalibrary.com" target="_blank">مكتبة شغف</a></h3>
+        <p>توفر آلاف الكتب والروايات العربية والعالمية مجانًا.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://dirwatnajah.com" target="_blank">كتب PDF عربية</a></h3>
+        <p>مكتبة ضخمة تضم آلاف الكتب الإلكترونية العربية والمترجمة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://estfed.com" target="_blank">Estfed</a></h3>
+        <p>موقع يوفر كتبًا إلكترونية مجانية في مجالات متعددة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://medium.com" target="_blank">Medium</a></h3>
+        <p>منصة تضم مقالات وكتبًا مجانية في مختلف المجالات.</p>
+        </div>  
+    </div>
+
+    <div class="platform-item">
+        <h3><a href="https://khamsat.com" target="_blank">خمسات</a></h3>
+        <p>منصة عربية للعمل الحر تتيح تقديم الخدمات المصغرة وبيعها.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://salla.sa" target="_blank">سلة</a></h3>
+        <p>منصة سعودية لإنشاء متاجر إلكترونية بسهولة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://mostaql.com" target="_blank">مستقل</a></h3>
+        <p>موقع عربي يجمع بين المستقلين وأصحاب المشاريع لإنجاز الأعمال.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://bootsnipp.com" target="_blank">BootSnipp</a></h3>
+        <p>موقع يقدم قوالب وعناصر تصميم مجانية باستخدام Bootstrap.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://www.shopify.com" target="_blank">Shopify</a></h3>
+        <p>منصة عالمية لإنشاء متاجر إلكترونية متكاملة.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://freelancer.com" target="_blank">Freelancer</a></h3>
+        <p>منصة عالمية للعمل الحر وتقديم خدمات في مختلف المجالات.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://upwork.com" target="_blank">Upwork</a></h3>
+        <p>منصة عالمية تربط بين المستقلين وأصحاب العمل عن بُعد.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://fiverr.com" target="_blank">Fiverr</a></h3>
+        <p>منصة عالمية تقدم خدمات مصغرة في مختلف المجالات.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://wix.com" target="_blank">Wix</a></h3>
+        <p>منصة لإنشاء مواقع إلكترونية بشكل مجاني أو مدفوع.</p>
+    </div>
+    <div class="platform-item">
+        <h3><a href="https://wordpress.org" target="_blank">WordPress</a></h3>
+        <p>نظام إدارة محتوى مجاني لإنشاء مواقع إلكترونية ومدونات.</p>
+    </div>
+            <div class="platform-item">
+                <h3><a href="https://www.almanhal.com" target="_blank">المنهل</a></h3>
+                <p>منصة عربية متخصصة في الكتب والبحوث الأكاديمية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- التعليم الإلكتروني -->
+    <section class="section">
+        <h2>منصات التعليم العربية</h2>
+        <div class="platform-list">
+            <div class="platform-item">
+                <h3><a href="https://azhar.eg/" target="_blank">الأزهر الشريف</a></h3>
+                <p>المنصة التعليمية لجامعة الأزهر</p>
+            </div>
+            
+            <div class="platform-item">
+                <h3><a href="https://www.zu.edu.lb/" target="_blank">جامعة الزيتونة</a></h3>
+                <p>الموقع الرسمي لجامعة الزيتونة</p>
+            </div>
+
+            <div class="platform-item">
+                <h3><a href="https://www.rwaq.org" target="_blank">رواق</a></h3>
+                <p>منصة عربية للتعليم المفتوح</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الجامعات -->
+    <section class="section">
+        <h2>الجامعات الكبرى</h2>
+        <div class="platform-list">
+            <h3>العربية:</h3>
+            <div class="platform-item">
+                <a href="https://ksu.edu.sa" target="_blank">جامعة الملك سعود</a> •
+                <a href="https://cu.edu.eg" target="_blank">جامعة القاهرة</a> •
+                <a href="https://www.aub.edu.lb" target="_blank">الجامعة الأمريكية في بيروت</a>
+            </div>
+
+            <h3>الغربية:</h3>
+            <div class="platform-item">
+                <a href="https://harvard.edu" target="_blank">هارفارد</a> •
+                <a href="https://mit.edu" target="_blank">MIT</a> •
+                <a href="https://ox.ac.uk" target="_blank">أكسفورد</a> •
+                <a href="https://stanford.edu" target="_blank">ستانفورد</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الحكمة والميثولوجيا -->
+    <section class="section">
+        <h2>مواقع الحكمة والأساطير</h2>
+        <div class="platform-list">
+            <div class="platform-item">
+                <h3>العالمية:</h3>
+                <a href="https://www.sacred-texts.com" target="_blank">النصوص المقدسة</a> •
+                <a href="https://www.greekmythology.com" target="_blank">الأساطير اليونانية</a>
+            </div>
+
+            <div class="platform-item">
+                <h3>الصينية:</h3>
+                <a href="https://ctext.org" target="_blank">النصوص الصينية الكلاسيكية</a> •
+                <a href="https://taoism.net" target="_blank">الطاوية</a>
+            </div>
+
+            <div class="platform-item">
+                <h3>البوذية:</h3>
+                <a href="https://www.accesstoinsight.org" target="_blank">نصوص بوذية</a> •
+                <a href="https://www.buddhanet.net" target="_blank">شبكة بوذا</a>
+            </div>
+
+            <div class="platform-item">
+                <h3>التصوف الإسلامي:</h3>
+                <a href="https://www.sufipoetry.com" target="_blank">الشعر الصوفي</a> •
+                <a href="https://alkitab.com" target="_blank">المكتبة الصوفية</a> •
+                <a href="https://www.dar-al-masnavi.org" target="_blank">دار المثنوي</a>
+            </div>
+        </div>
+    </section>
+                <script>
+                    // قائمة ببعض الأخبار العلمية والروابط
+                    const scienceNews = [
+                        { title: "اكتشاف جديد في مجال الذكاء الاصطناعي", link: "https://example.com/ai-discovery" },
+                        { title: "تطورات جديدة في تقنية الطاقة الشمسية", link: "https://example.com/solar-energy" },
+                        { title: "دراسة جديدة حول تأثير التغير المناخي", link: "https://example.com/climate-change" }
+                    ];
+                
+                    let currentIndex = 0;
+                
+                    function updateScienceNews() {
+                        const news = scienceNews[currentIndex];
+                        document.getElementById('science-news-link').textContent = news.title;
+                        document.getElementById('science-news-link').href = news.link;
+                        currentIndex = (currentIndex + 1) % scienceNews.length;
+                    }
+                
+                    // تحديث الأخبار كل 5 ثوانٍ
+                    setInterval(updateScienceNews, 5000);
+                    updateScienceNews(); // تشغيل أول خبر فور تحميل الصفحة
+                </script>
+                <!-- إضافة باقي المنصات بنفس النمط -->
+            </div>
+            <section class="features">
+                <!-- المنصات التعليمية -->
+                <div class="feature-card">
+                    <h2>🏛️ المنصات التعليمية</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://www.khanacademy.org">خان أكاديمي (Khan Academy)</a></h3>
+                        <p>منصة تعليمية مجانية تقدم دروساً في الرياضيات والعلوم والبرمجة</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.canva.com">كانفا (Canva)</a></h3>
+                        <p>منصة تصميم إبداعية لإنشاء تصاميم احترافية</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.ted.com">تيد (TED)</a></h3>
+                        <p>محاضرات ملهمة من خبراء عالميين</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.edraak.org">إدراك (Edraak)</a></h3>
+                        <p>مساقات أكاديمية عربية مجانية</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.rwaq.org">رواق (Rwaq)</a></h3>
+                        <p>دورات تعليمية باللغة العربية</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.maaref.org">معارف (Maaref)</a></h3>
+                        <p>محتوى تعليمي وثقافي متخصص</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://samalmukhtar.github.io/MAT/">ماتريكس المهام (MAT)</a></h3>
+                        <p>منصة لإدارة المهام الدراسية والموارد التعليمية</p>
+                    </div>
+                </div>
+            
+                <!-- العلوم الروحانية -->
+                <div class="feature-card">
+                    <h2>🔮 العلوم الروحانية</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://www.islamicbook.ws/amma/tfsir-alahlam-abn-sirin.html">تفسير الأحلام</a></h3>
+                        <p>دراسة وتأويل الأحلام وفق المنظور الإسلامي</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.quran.com/">القرآن الكريم</a></h3>
+                        <p>المصدر الأساسي للعلوم الروحانية</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://hadithprophet.com/">الحديث النبوي</a></h3>
+                        <p>تعاليم النبي محمد ﷺ في الروحانية</p>
+                    </div>
+                </div>
+            
+                <!-- العلوم الطبيعية -->
+                <div class="feature-card">
+                    <h2>🌿 العلوم الطبيعية</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://www.nature.com/">مجلة Nature</a></h3>
+                        <p>أبحاث ودراسات علمية رائدة</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.sciencedirect.com/">ScienceDirect</a></h3>
+                        <p>مصدر للمقالات العلمية المتخصصة</p>
+                    </div>
+                </div>
+            
+                <!-- العلوم الاجتماعية -->
+                <div class="feature-card">
+                    <h2>👥 العلوم الاجتماعية</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://www.jstor.org/">JSTOR</a></h3>
+                        <p>مكتبة أكاديمية للعلوم الإنسانية</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.sociologicalreview.com/">Sociological Review</a></h3>
+                        <p>أبحاث في علم الاجتماع</p>
+                    </div>
+                </div>
+            
+                <!-- العلوم الإنسانية -->
+                <div class="feature-card">
+                    <h2>🎨 العلوم الإنسانية</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://www.humanities.org/">Humanities</a></h3>
+                        <p>مقالات في الثقافة والفنون</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://www.jstor.org/">JSTOR</a></h3>
+                        <p>موارد أكاديمية للدراسات الإنسانية</p>
+                    </div>
+                </div>
+            
+                <!-- التواصل الاجتماعي -->
+                <div class="feature-card">
+                    <h2>📱 التواصل الاجتماعي</h2>
+                    <div class="platform-item">
+                        <h3><a href="https://chat.whatsapp.com/KnOYqkBsfGs0dr4WjOVOjT">مجموعة الواتساب</a></h3>
+                        <p>انضم لمجتمعنا التعليمي عبر واتساب</p>
+                    </div>
+                    <div class="platform-item">
+                        <h3><a href="https://t.me/example">قناة التليجرام</a></h3>
+                        <p>تواصل معنا عبر منصة التليجرام</p>
+                    </div>
+                </div>
+            </section>
+            <!-- العلوم الروحانية -->
+            <div class="feature-card">
+                <h2>🕋 العلوم الروحانية</h2>
+                <div class="platform-item">
+                    <h3><a href="https://quran.com">القرآن الكريم</a></h3>
+                    <p>المصدر الأساسي للعلوم الروحانية</p>
+                </div>
+                <!-- إضافة باقي المحتوى -->
+            </div>
+
+            <!-- قسم الفيديوهات -->
+            <div class="feature-card">
+                <h2>🎥 الفيديوهات التعليمية</h2>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/DDrQZH8Mwxs" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <!-- قسم الفيديوهات -->
+            <div class="feature-card">
+                <h2>🎥 مصير الشمس</h2>
+                <div class="video-container">
+                    <!-- الفيديو الأول -->
+                    <iframe 
+                        src="https://www.youtube.com/embed/DDrQZH8Mwxs" 
+                        title="الفيديو التعليمي الأول"
+                        allowfullscreen>
+                    </iframe>
+                    
+                    <!-- الفيديو الجديد -->
+                    <iframe 
+                        src="https://www.youtube.com/embed/UeaXzIZL9kc?start=44" 
+                        title="دورة الذكاء الاصطناعي"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <!-- قسم الفيديوهات التعليمية -->
+            <div class="feature-card">
+                <h2> كيف تفهم الروحانية</h2>
+                <div class="video-container">
+                    
+                    <!-- فيديو أساسي -->
+                    <iframe 
+                        src="https://www.youtube.com/embed/DDrQZH8Mwxs"
+                        title="الفيديو التأسيسي"
+                        allowfullscreen>
+                    </iframe>
+        
+                    <!-- سلسلة المعارف القديمة 7 -->
+                    <iframe
+                        src="https://www.youtube.com/embed/eVOBxvtcZnU?start=413"
+                        title="سلسلة المعارف القديمة الجزء 7"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+        
+                    <!-- كيف تتعلم علوم الفجر -->
+                    <iframe
+                        src="https://www.youtube.com/embed/8fe0LrGBToY?start=7"
+                        title="دورة علوم الفجر التعليمية"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        <!-- قسم الواتساب -->
+        <section class="feature-card">
+            <h2>📲 انضم إلى مجتمعنا</h2>
+            <a href="https://chat.whatsapp.com/KnOYqkBsfGs0dr4WjOVOjT" class="cta-button">
+                انضم عبر واتساب
+            </a>
+        </section>
+        <!DOCTYPE html>
+        <html lang="ar">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>تحميل التطبيق</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    text-align: center;
+                    direction: rtl;
+                    background-color: #f8f9fa;
+                    padding: 20px;
+                }
+                .container {
+                    background: #263f92;
+                    padding: 20px;
+                    border-radius: 10px;
+                    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                    display: inline-block;
+                }
+                .download-section {
+                    margin-top: 20px;
+                }
+                .download-section a {
+                    display: inline-block;
+                    margin: 10px;
+                    text-decoration: none;
+                }
+                .download-section img {
+                    width: 150px;
+                    height: auto;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>📲 حمّل تطبيقنا الآن واستمتع بتجربة فريدة !</h1>
+                <p>متاح على أنظمة أندرويد و iOS، لا تفوّت الفرصة!</p>
+                <div class="download-section">
+                    <a href="https://median.co/share/ylyzqy" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="تحميل للأندرويد">
+                    </a>
+                    <a href="https://median.co/share/ylyzqy" target="_blank">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="تحميل للآيفون">
+                    </a>
+                </div>
+            </div>
+        </body>
+        </html>
+        
+        <!-- قسم التعليقات -->
+        <section class="comment-section feature-card">
+            <h2>💬 شاركنا رأيك</h2>
+            <form id="commentForm" class="comment-form">
+                <input type="text" id="name" placeholder="اسمك الكريم" required>
+                <textarea id="comment" rows="5" placeholder="اكتب تعليقك هنا..." required></textarea>
+                <button type="submit" class="cta-button">إرسال التعليق</button>
+            </form>
+            <div id="comments" style="margin-top: 20px;"></div>
+        </section>
+
+        <footer>
+            <p>✨ جميع الحقوق محفوظة للمعلم الأكبر</p>
+            <p>⚡ صنع بـ كلود و ديب سيك<strong> </strong> |  المدرسة © 2024</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('commentForm').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const comment = document.getElementById('comment').value;
+            
+            const commentDiv = document.createElement('div');
+            commentDiv.className = 'platform-item';
+            commentDiv.innerHTML = `
+                <h3 style="color: #ffd700;">${name}</h3>
+                <p>${comment}</p>
+                <small style="color: #00B4D8;">${new Date().toLocaleString()}</small>
+            `;
+            
+            document.getElementById('comments').prepend(commentDiv);
+            document.getElementById('commentForm').reset();
+        };
+    </script>
+</body>
+</html>
+</body>
+</html>
